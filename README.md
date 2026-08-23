@@ -31,6 +31,3 @@ After reset is released, the state transitions are:
 ```text
 RED → GREEN → YELLOW → RED
 
-
-
-
