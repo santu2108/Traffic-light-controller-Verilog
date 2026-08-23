@@ -35,6 +35,6 @@ RED → GREEN → YELLOW → RED
 
 
 
+<img width="1774" height="887" alt="output" src="https://github.com/user-attachments/assets/7b731e04-83ba-4173-89e3-6577afa3e24f" />
 
-<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/f8d938c2-3634-471a-9012-e95a5bb6a95a" />
 
